@@ -1,4 +1,5 @@
 # mcp-server-chatsum
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/chatmcp/mcp-server-chatsum)](https://archestra.ai/mcp-catalog/chatmcp__mcp-server-chatsum)
 
 This MCP Server is used to summarize your chat messages.
 
