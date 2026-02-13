@@ -1,5 +1,7 @@
 # mcp-server-chatsum
 
+[![AgentAudit: Safe](https://img.shields.io/badge/AgentAudit-Safe-brightgreen)](https://www.agentaudit.dev/audit/mcp-server-chatsum)
+
 This MCP Server is used to summarize your chat messages.
 
 [中文说明](README_CN.md)
